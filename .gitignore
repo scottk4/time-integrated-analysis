@@ -1,0 +1,23 @@
+.venv
+# Secrets and local environment variables
+.env
+.env.local
+*.key
+
+# Dependencies
+node_modules/
+venv/
+__pycache__/
+
+# Build artifacts and logs
+dist/
+build/
+*.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+
+*.nc
