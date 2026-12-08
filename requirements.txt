@@ -1,0 +1,17 @@
+pystac-client
+planetary-computer
+pandas
+xarray
+rioxarray
+
+geopandas
+matplotlib
+xarray-spatial
+rioxarray
+stackstac
+dask[distributed]
+omnicloudmask
+
+
+jupyterlab
+ipykernel
